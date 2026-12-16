@@ -77,6 +77,12 @@ Open Claude Desktop, go to Settings, then Developer, then Edit Config, and add t
 }
 ```
 
+Or let the helper add it for you. It backs up the config first and keeps every other setting:
+
+```bash
+node tools/add-to-claude-desktop.mjs "<path to claude_desktop_config.json>"
+```
+
 Restart Claude Desktop. Then ask, for example:
 
 - "Which orders shipped late this week, and which carrier keeps missing?"
